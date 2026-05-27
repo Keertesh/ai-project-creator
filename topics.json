@@ -1,0 +1,380 @@
+[
+  {
+    "id": "sentiment-analyzer",
+    "name": "Sentiment Analyzer",
+    "description": "Analyze the emotional tone of any text using VADER with a colorful CLI dashboard showing polarity scores and sentiment breakdown",
+    "keywords": ["NLP", "sentiment", "VADER", "emotion", "text-analysis"]
+  },
+  {
+    "id": "text-summarizer",
+    "name": "Text Summarizer",
+    "description": "Summarize long articles and documents using extractive NLP, ranking sentences by TF-IDF importance",
+    "keywords": ["NLP", "summarization", "TF-IDF", "extractive", "text-processing"]
+  },
+  {
+    "id": "spam-detector",
+    "name": "Spam Detector",
+    "description": "Classify emails and messages as spam or ham using Naive Bayes trained on a built-in labeled dataset",
+    "keywords": ["ML", "Naive-Bayes", "classification", "spam", "NLP"]
+  },
+  {
+    "id": "language-detector",
+    "name": "Language Detector",
+    "description": "Detect the language of any text input with confidence scores across 55+ languages using statistical n-gram models",
+    "keywords": ["NLP", "language-detection", "multilingual", "n-gram"]
+  },
+  {
+    "id": "word-cloud-generator",
+    "name": "Word Cloud Generator",
+    "description": "Generate beautiful, topic-shaped word clouds from any text file or URL with customizable color palettes",
+    "keywords": ["NLP", "visualization", "word-cloud", "text-mining"]
+  },
+  {
+    "id": "named-entity-extractor",
+    "name": "Named Entity Extractor",
+    "description": "Extract people, places, organizations, and dates from any text using spaCy NER with a structured output report",
+    "keywords": ["NLP", "NER", "spaCy", "information-extraction", "entities"]
+  },
+  {
+    "id": "text-similarity-checker",
+    "name": "Text Similarity Checker",
+    "description": "Measure semantic similarity between texts using TF-IDF cosine similarity and highlight matching phrases",
+    "keywords": ["NLP", "similarity", "cosine", "TF-IDF", "plagiarism"]
+  },
+  {
+    "id": "keyword-extractor",
+    "name": "Keyword Extractor",
+    "description": "Extract the top keywords and keyphrases from any document using RAKE and TF-IDF with importance scoring",
+    "keywords": ["NLP", "keywords", "RAKE", "TF-IDF", "information-retrieval"]
+  },
+  {
+    "id": "code-comment-generator",
+    "name": "Code Comment Generator",
+    "description": "Auto-generate docstrings and inline comments for Python functions using rule-based AST analysis",
+    "keywords": ["NLP", "code-generation", "AST", "documentation", "Python"]
+  },
+  {
+    "id": "color-palette-extractor",
+    "name": "Color Palette Extractor",
+    "description": "Extract dominant color palettes from any image using K-Means clustering and display hex codes with swatches",
+    "keywords": ["computer-vision", "K-Means", "clustering", "color", "image-processing"]
+  },
+  {
+    "id": "background-remover",
+    "name": "Background Remover",
+    "description": "Remove backgrounds from portrait and product images using GrabCut algorithm and edge detection",
+    "keywords": ["computer-vision", "GrabCut", "segmentation", "image-processing", "OpenCV"]
+  },
+  {
+    "id": "object-counter",
+    "name": "Object Counter",
+    "description": "Count and localize specific objects in images using contour detection and shape analysis with annotated output",
+    "keywords": ["computer-vision", "object-detection", "contours", "OpenCV", "counting"]
+  },
+  {
+    "id": "receipt-ocr",
+    "name": "Receipt OCR Parser",
+    "description": "Extract text, line items, and totals from receipt images using Tesseract OCR and regex parsing",
+    "keywords": ["computer-vision", "OCR", "Tesseract", "parsing", "document-AI"]
+  },
+  {
+    "id": "face-blur-tool",
+    "name": "Face Blur Tool",
+    "description": "Automatically detect and blur faces in images for privacy protection using Haar Cascades and Gaussian blur",
+    "keywords": ["computer-vision", "privacy", "face-detection", "OpenCV", "image-processing"]
+  },
+  {
+    "id": "image-duplicate-finder",
+    "name": "Image Duplicate Finder",
+    "description": "Find visually duplicate and near-duplicate images in a folder using perceptual hashing (pHash)",
+    "keywords": ["computer-vision", "perceptual-hashing", "deduplication", "image-processing"]
+  },
+  {
+    "id": "audio-classifier",
+    "name": "Audio Sound Classifier",
+    "description": "Classify environmental sounds (claps, knocks, speech, music) using MFCC features and a trained scikit-learn model",
+    "keywords": ["audio", "MFCC", "classification", "librosa", "sound-recognition"]
+  },
+  {
+    "id": "music-bpm-detector",
+    "name": "Music BPM Detector",
+    "description": "Detect BPM, key signature, and energy level of music files with beat visualization using librosa",
+    "keywords": ["audio", "BPM", "music-analysis", "librosa", "beat-detection"]
+  },
+  {
+    "id": "audio-visualizer",
+    "name": "Audio Waveform Visualizer",
+    "description": "Generate stunning waveform, spectrogram, and frequency plots from any audio file and save as images",
+    "keywords": ["audio", "visualization", "spectrogram", "librosa", "matplotlib"]
+  },
+  {
+    "id": "csv-auto-analyst",
+    "name": "CSV Auto Analyst",
+    "description": "Automatically analyze any CSV file: detect column types, find correlations, spot outliers, and generate a full stats report",
+    "keywords": ["data-science", "pandas", "statistics", "EDA", "data-analysis"]
+  },
+  {
+    "id": "anomaly-detector",
+    "name": "Time-Series Anomaly Detector",
+    "description": "Detect anomalies in time-series data using Isolation Forest and Z-score methods with matplotlib visualization",
+    "keywords": ["ML", "anomaly-detection", "Isolation-Forest", "time-series", "scikit-learn"]
+  },
+  {
+    "id": "trend-forecaster",
+    "name": "Trend Forecaster",
+    "description": "Forecast future trends in any time-series dataset using linear regression and polynomial models with confidence intervals",
+    "keywords": ["ML", "forecasting", "regression", "time-series", "prediction"]
+  },
+  {
+    "id": "data-cleaner",
+    "name": "AI Data Cleaner",
+    "description": "Auto-detect and fix missing values, outliers, duplicate rows, and type inconsistencies in any CSV dataset",
+    "keywords": ["data-science", "data-cleaning", "pandas", "preprocessing", "quality"]
+  },
+  {
+    "id": "correlation-finder",
+    "name": "Correlation Finder",
+    "description": "Discover hidden correlations and feature relationships in datasets with a heatmap and ranked correlation report",
+    "keywords": ["data-science", "correlation", "pandas", "visualization", "feature-engineering"]
+  },
+  {
+    "id": "chatbot-faq",
+    "name": "FAQ Chatbot",
+    "description": "Build a context-aware FAQ chatbot from any text document using TF-IDF retrieval and cosine similarity matching",
+    "keywords": ["NLP", "chatbot", "retrieval", "TF-IDF", "Q&A"]
+  },
+  {
+    "id": "quiz-generator",
+    "name": "Quiz Generator",
+    "description": "Automatically generate multiple-choice quiz questions from any educational text using NLP and distractor generation",
+    "keywords": ["NLP", "education", "quiz", "question-generation", "NER"]
+  },
+  {
+    "id": "flashcard-creator",
+    "name": "Flashcard Creator",
+    "description": "Convert any study material into spaced-repetition flashcards with automatic front/back generation from key sentences",
+    "keywords": ["NLP", "education", "flashcards", "spaced-repetition", "summarization"]
+  },
+  {
+    "id": "readability-analyzer",
+    "name": "Text Readability Analyzer",
+    "description": "Score text readability using 6 metrics (Flesch, Gunning Fog, SMOG, Coleman-Liau, ARI, Dale-Chall) with grade level report",
+    "keywords": ["NLP", "readability", "text-analysis", "Flesch", "education"]
+  },
+  {
+    "id": "grammar-checker",
+    "name": "Grammar & Style Checker",
+    "description": "Check grammar, detect passive voice, flag overused words, and score writing quality with actionable suggestions",
+    "keywords": ["NLP", "grammar", "writing", "style-analysis", "text-processing"]
+  },
+  {
+    "id": "plagiarism-checker",
+    "name": "Plagiarism Checker",
+    "description": "Detect textual similarity and potential plagiarism between documents using shingling and Jaccard similarity",
+    "keywords": ["NLP", "plagiarism", "similarity", "shingling", "Jaccard"]
+  },
+  {
+    "id": "resume-parser",
+    "name": "Resume Parser",
+    "description": "Parse and structure resume/CV data: extract name, contact info, skills, education, and experience into JSON",
+    "keywords": ["NLP", "resume", "parsing", "information-extraction", "HR-AI"]
+  },
+  {
+    "id": "job-description-parser",
+    "name": "Job Description Skill Extractor",
+    "description": "Extract required skills, experience level, and keywords from job postings and score candidate fit",
+    "keywords": ["NLP", "HR-AI", "job-matching", "skill-extraction", "text-mining"]
+  },
+  {
+    "id": "url-phishing-detector",
+    "name": "URL Phishing Detector",
+    "description": "Detect phishing URLs using 20+ handcrafted ML features (length, entropy, special chars, domain age signals)",
+    "keywords": ["ML", "cybersecurity", "phishing", "URL-analysis", "classification"]
+  },
+  {
+    "id": "password-strength-analyzer",
+    "name": "Password Strength Analyzer",
+    "description": "Score password strength with entropy calculation, pattern detection, and breach list checking using ML features",
+    "keywords": ["ML", "cybersecurity", "password", "entropy", "security"]
+  },
+  {
+    "id": "clickbait-detector",
+    "name": "Clickbait Headline Detector",
+    "description": "Detect clickbait vs genuine news headlines using linguistic features, exclamation patterns, and a trained classifier",
+    "keywords": ["NLP", "ML", "clickbait", "fake-news", "media-analysis"]
+  },
+  {
+    "id": "fake-review-detector",
+    "name": "Fake Review Detector",
+    "description": "Detect potentially fake product reviews using writing style analysis, burst patterns, and ML classification",
+    "keywords": ["NLP", "ML", "fake-reviews", "sentiment", "e-commerce"]
+  },
+  {
+    "id": "price-predictor",
+    "name": "Price Predictor",
+    "description": "Predict item prices using multiple regression models trained on feature-rich synthetic data with cross-validation",
+    "keywords": ["ML", "regression", "prediction", "scikit-learn", "feature-engineering"]
+  },
+  {
+    "id": "recommendation-engine",
+    "name": "Content-Based Recommendation Engine",
+    "description": "Build a movie/book recommendation engine using TF-IDF content similarity and collaborative filtering signals",
+    "keywords": ["ML", "recommendations", "collaborative-filtering", "TF-IDF", "similarity"]
+  },
+  {
+    "id": "clustering-explorer",
+    "name": "Text Clustering Explorer",
+    "description": "Cluster a collection of text documents using K-Means + TF-IDF and visualize with t-SNE and topic labels",
+    "keywords": ["ML", "clustering", "K-Means", "t-SNE", "NLP", "visualization"]
+  },
+  {
+    "id": "topic-modeler",
+    "name": "Topic Modeler",
+    "description": "Discover hidden topics in a document collection using LDA (Latent Dirichlet Allocation) with pyLDAvis visualization",
+    "keywords": ["NLP", "LDA", "topic-modeling", "unsupervised", "text-mining"]
+  },
+  {
+    "id": "emotion-timeline",
+    "name": "Emotion Timeline Tracker",
+    "description": "Track how emotions evolve through a long text (book chapter, transcript) and plot sentiment arc with key turning points",
+    "keywords": ["NLP", "emotion", "sentiment", "timeline", "visualization"]
+  },
+  {
+    "id": "image-sharpener",
+    "name": "AI Image Enhancer",
+    "description": "Enhance, sharpen, and upscale blurry images using unsharp masking, denoising filters, and CLAHE contrast enhancement",
+    "keywords": ["computer-vision", "image-enhancement", "CLAHE", "denoising", "OpenCV"]
+  },
+  {
+    "id": "sketch-colorizer",
+    "name": "Sketch Colorizer",
+    "description": "Add realistic color hints to black-and-white line drawings using color propagation and edge-preserving filters",
+    "keywords": ["computer-vision", "colorization", "image-processing", "OpenCV", "art"]
+  },
+  {
+    "id": "barcode-scanner",
+    "name": "Barcode & QR Scanner",
+    "description": "Decode QR codes and barcodes from images or webcam feed and parse the embedded data with product lookup",
+    "keywords": ["computer-vision", "QR-code", "barcode", "pyzbar", "decoding"]
+  },
+  {
+    "id": "posture-corrector",
+    "name": "Posture Corrector",
+    "description": "Detect bad sitting posture via webcam using MediaPipe pose landmarks and alert with on-screen warnings",
+    "keywords": ["computer-vision", "MediaPipe", "pose-estimation", "health", "real-time"]
+  },
+  {
+    "id": "hand-gesture-recognizer",
+    "name": "Hand Gesture Recognizer",
+    "description": "Recognize 10 hand gestures (thumbs up, peace, fist, etc.) in real-time using MediaPipe Hands landmarks",
+    "keywords": ["computer-vision", "MediaPipe", "gesture", "hand-tracking", "real-time"]
+  },
+  {
+    "id": "document-classifier",
+    "name": "Document Type Classifier",
+    "description": "Classify scanned documents (invoice, contract, receipt, letter) by type using TF-IDF features and SVM",
+    "keywords": ["ML", "document-AI", "classification", "OCR", "SVM"]
+  },
+  {
+    "id": "meeting-summarizer",
+    "name": "Meeting Transcript Summarizer",
+    "description": "Summarize meeting transcripts into structured action items, decisions, and key points with speaker attribution",
+    "keywords": ["NLP", "summarization", "meetings", "action-items", "productivity"]
+  },
+  {
+    "id": "code-bug-finder",
+    "name": "Python Code Bug Finder",
+    "description": "Analyze Python code for common bugs, anti-patterns, complexity hotspots, and security issues using AST analysis",
+    "keywords": ["code-analysis", "AST", "bugs", "static-analysis", "Python"]
+  },
+  {
+    "id": "sql-query-generator",
+    "name": "Natural Language to SQL Generator",
+    "description": "Convert plain English questions to SQL queries using pattern matching, schema understanding, and template filling",
+    "keywords": ["NLP", "SQL", "text-to-SQL", "databases", "code-generation"]
+  },
+  {
+    "id": "arxiv-summarizer",
+    "name": "arXiv Paper Summarizer",
+    "description": "Fetch and summarize AI research papers from arXiv by ID or keyword search with key findings extraction",
+    "keywords": ["NLP", "research", "arXiv", "summarization", "academic"]
+  },
+  {
+    "id": "github-repo-analyzer",
+    "name": "GitHub Repo Analyzer",
+    "description": "Analyze any public GitHub repo: commit patterns, top contributors, language breakdown, and activity heatmap",
+    "keywords": ["analytics", "GitHub", "git", "visualization", "developer-tools"]
+  },
+  {
+    "id": "news-bias-detector",
+    "name": "News Bias Detector",
+    "description": "Detect political bias and emotional tone in news articles using lexicon-based analysis and loaded language detection",
+    "keywords": ["NLP", "media-analysis", "bias", "sentiment", "journalism"]
+  },
+  {
+    "id": "math-solver",
+    "name": "Step-by-Step Math Solver",
+    "description": "Solve algebra, calculus, and statistics problems step-by-step using SymPy with LaTeX-formatted explanations",
+    "keywords": ["math", "SymPy", "algebra", "calculus", "education"]
+  },
+  {
+    "id": "unit-converter-ai",
+    "name": "Natural Language Unit Converter",
+    "description": "Convert between any units using natural language input (e.g. '5 miles in km', '100 USD in EUR today')",
+    "keywords": ["NLP", "unit-conversion", "parsing", "pint", "utilities"]
+  },
+  {
+    "id": "image-caption-generator",
+    "name": "Image Caption Generator",
+    "description": "Generate descriptive captions for images using BLIP (Bootstrapping Language-Image Pre-training) transformers",
+    "keywords": ["computer-vision", "NLP", "BLIP", "transformers", "image-captioning"]
+  },
+  {
+    "id": "voice-transcriber",
+    "name": "Voice Transcriber",
+    "description": "Transcribe speech from audio files to text using OpenAI Whisper with timestamps and speaker labeling",
+    "keywords": ["audio", "speech-to-text", "Whisper", "transcription", "ASR"]
+  },
+  {
+    "id": "pdf-qa-bot",
+    "name": "PDF Question-Answering Bot",
+    "description": "Ask questions about any PDF document using TF-IDF retrieval and extractive reading comprehension",
+    "keywords": ["NLP", "PDF", "Q&A", "retrieval", "document-AI", "RAG"]
+  },
+  {
+    "id": "api-mock-generator",
+    "name": "API Mock Data Generator",
+    "description": "Generate realistic mock API responses from JSON schema definitions using Faker and type-aware data synthesis",
+    "keywords": ["testing", "mock-data", "API", "Faker", "JSON-schema", "developer-tools"]
+  },
+  {
+    "id": "log-anomaly-detector",
+    "name": "Log Anomaly Detector",
+    "description": "Detect anomalous patterns in server log files using unsupervised clustering and frequency analysis",
+    "keywords": ["ML", "log-analysis", "anomaly-detection", "clustering", "DevOps"]
+  },
+  {
+    "id": "stock-sentiment-tracker",
+    "name": "Stock Sentiment Tracker",
+    "description": "Track public sentiment around any stock ticker from RSS news feeds with rolling sentiment scores and trend charts",
+    "keywords": ["NLP", "finance", "sentiment", "RSS", "visualization"]
+  },
+  {
+    "id": "text-style-transfer",
+    "name": "Text Style Transformer",
+    "description": "Rewrite text in different styles (formal, casual, pirate, Shakespearean) using rule-based and template transformation",
+    "keywords": ["NLP", "text-generation", "style-transfer", "writing", "creative-AI"]
+  },
+  {
+    "id": "chess-move-analyzer",
+    "name": "Chess Move Analyzer",
+    "description": "Analyze chess games from PGN files: find blunders, suggest improvements, and visualize piece activity heatmaps",
+    "keywords": ["game-AI", "chess", "python-chess", "analysis", "strategy"]
+  },
+  {
+    "id": "plant-disease-detector",
+    "name": "Plant Disease Detector",
+    "description": "Detect signs of disease in plant leaf photos using color analysis, texture features, and ML classification",
+    "keywords": ["computer-vision", "agriculture", "disease-detection", "classification", "health"]
+  }
+]
